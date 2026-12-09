@@ -1,0 +1,12 @@
+# ninja log v7
+4	66	1796693730203663842	CMakeFiles/takoyaki_fast.dir/src/Takoyaki.cpp.o	fee4a5eade8bb485
+2	74	1796770988884943362	CMakeFiles/takoyaki_fast.dir/src/Samurai.cpp.o	1f38ca9f93ead893
+2	74	1796770523184346561	CMakeFiles/takoyaki_fast.dir/src/main.cpp.o	8c38a7b69699d824
+1	237	1796693730201898669	CMakeFiles/takoyaki_fast.dir/src/Oni.cpp.o	f5036bf7857d6372
+1	234	1796694108997436457	CMakeFiles/takoyaki_fast.dir/src/Jogo.cpp.o	1365b0f8ed434612
+74	153	1796770988957441882	takoyaki_fast	ecaa9c898e7bc646
+1	486	1796776674118762170	CMakeFiles/takoyaki_fast.dir/src/Oni.cpp.o	f5036bf7857d6372
+3	93	1796776685878608253	CMakeFiles/takoyaki_fast.dir/src/Takoyaki.cpp.o	fee4a5eade8bb485
+2	347	1796776685877608266	CMakeFiles/takoyaki_fast.dir/src/Samurai.cpp.o	1f38ca9f93ead893
+93	1102	1796776685968607075	CMakeFiles/takoyaki_fast.dir/src/main.cpp.o	8c38a7b69699d824
+1103	1253	1796776686979400720	takoyaki_fast	ecaa9c898e7bc646
