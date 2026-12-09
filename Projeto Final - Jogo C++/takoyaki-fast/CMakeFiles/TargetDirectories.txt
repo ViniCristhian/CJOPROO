@@ -1,3 +1,0 @@
-/home/vinicristt/Documentos/Faculdade/CJOPROO/CJOPROO/Projeto Final - Jogo C++/takoyaki-fast/CMakeFiles/takoyaki_fast.dir
-/home/vinicristt/Documentos/Faculdade/CJOPROO/CJOPROO/Projeto Final - Jogo C++/takoyaki-fast/CMakeFiles/edit_cache.dir
-/home/vinicristt/Documentos/Faculdade/CJOPROO/CJOPROO/Projeto Final - Jogo C++/takoyaki-fast/CMakeFiles/rebuild_cache.dir

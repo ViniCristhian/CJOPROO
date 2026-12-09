@@ -1,0 +1,27 @@
+# Saidas do CMake
+/build/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/takoyaki_fast
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Arquivos compilados
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Arquivos temporarios de editores e sistema
+/.idea/
+CMakeUserPresets.json
+.DS_Store
+*.swp
+*~

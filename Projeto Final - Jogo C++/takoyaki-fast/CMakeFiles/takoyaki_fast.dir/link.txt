@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/takoyaki_fast.dir/link.d CMakeFiles/takoyaki_fast.dir/src/Oni.cpp.o CMakeFiles/takoyaki_fast.dir/src/Samurai.cpp.o CMakeFiles/takoyaki_fast.dir/src/Takoyaki.cpp.o CMakeFiles/takoyaki_fast.dir/src/main.cpp.o -o takoyaki_fast  /usr/lib64/libraylib.so -L/usr/lib64 -lraylib

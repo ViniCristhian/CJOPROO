@@ -10,8 +10,8 @@
 
 int main()
 {
-    const int larguraTela = 1080;
-    const int alturaTela = 720;
+    const int larguraTela = 1920;
+    const int alturaTela = 1080;
     InitWindow(larguraTela, alturaTela, "Takoyaki Fast");
     InitAudioDevice();
     SetTargetFPS(60);
